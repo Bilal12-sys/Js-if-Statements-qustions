@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --- CENTER ALL BOXES ON PAGE --- */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: linear-gradient(135deg, #0a0f24, #001a3e, #003871);
+  min-height: 100vh;
+  padding: 20px;
+  color: #fff;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* --- MAIN HEADING --- */
+h1 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 25px;
+  color: #ffffff;
+  text-shadow: 0 0 10px #00aaff;
+  font-weight: 600;
+}
+
+/* --- TASK BOX STYLING --- */
+.box {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 40px;
+    width: 90%;
+    max-width: 480px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 0 15px rgba(0, 136, 255, 0.3);
+    animation: pop 1s ease;
+}
+
+/* Animation when boxes appear */
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+
+/* --- SUB HEADINGS --- */
+.box h2, h2 {
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #b9e8ff;
+  text-shadow: 0 0 5px #008cff;
+}
+
+/* --- BUTTON STYLE --- */
+button {
+  padding: 12px 22px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #0099ff, #005fcc);
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(0, 132, 255, 0.4);
+}
+
+button:hover {
+  background: linear-gradient(135deg, #00b7ff, #0072e6);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0, 170, 255, 0.6);
+}
+
+/* --- RESULT TEXT --- */
+p {
+  margin-top: 12px;
+  font-size: 18px;
+  color: #e0f7ff;
+  font-weight: 500;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
